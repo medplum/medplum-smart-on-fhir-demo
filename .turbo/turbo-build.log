@@ -1,5 +1,5 @@
 
-> medplum-smart-on-fhir-demo@5.2.21 build
+> medplum-smart-on-fhir-demo@5.3.0 build
 > tsc && vite build
 
 [36mvite v8.4.2 [32mbuilding client environment for production...[36m[39m
@@ -7,16 +7,16 @@ transforming...
 ✓ 7797 modules transformed.
 rendering chunks...
 computing gzip size...
-dist/assets/favicon-CT7MUKFW.svg    0.24 kB │ gzip:   0.19 kB
-dist/index.html                     0.48 kB │ gzip:   0.31 kB
-dist/assets/index-Ck7q8pD1.css    252.82 kB │ gzip:  37.03 kB
-dist/assets/dist-D2wCdSiC.js        1.58 kB │ gzip:   0.75 kB
-dist/assets/chart-C75MgWML.js     173.62 kB │ gzip:  60.25 kB
-dist/assets/index-C461APMR.js     894.69 kB │ gzip: 266.51 kB
-
 [33m[plugin builtin:vite-reporter] 
 (!) Some chunks are larger than 500 kB after minification. Consider:
 - Using dynamic import() to code-split the application
 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
-[32m✓ built in 6.74s[39m
+dist/assets/favicon-CT7MUKFW.svg    0.24 kB │ gzip:   0.19 kB
+dist/index.html                     0.48 kB │ gzip:   0.31 kB
+dist/assets/index-Ck7q8pD1.css    252.82 kB │ gzip:  37.03 kB
+dist/assets/dist-CXK-pbi1.js        1.58 kB │ gzip:   0.75 kB
+dist/assets/chart-C75MgWML.js     173.62 kB │ gzip:  60.25 kB
+dist/assets/index-DNHYkg-P.js     895.13 kB │ gzip: 266.62 kB
+
+[32m✓ built in 6.34s[39m
